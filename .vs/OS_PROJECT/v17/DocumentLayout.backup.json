@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\Sem4 Lab\\OS\\Project_OS\\OS_PROJECT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A09F6D3B-0B28-46B3-BE5F-F371DECAE5F0}|OS_PROJECT\\OS_PROJECT.vcxproj|C:\\Users\\HP\\Desktop\\Sem4 Lab\\OS\\Project_OS\\OS_PROJECT\\OS_PROJECT\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A09F6D3B-0B28-46B3-BE5F-F371DECAE5F0}|OS_PROJECT\\OS_PROJECT.vcxproj|solutionrelative:OS_PROJECT\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\Sem4 Lab\\OS\\Project_OS\\OS_PROJECT\\OS_PROJECT\\Source.cpp",
+              "RelativeDocumentMoniker": "OS_PROJECT\\Source.cpp",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\Sem4 Lab\\OS\\Project_OS\\OS_PROJECT\\OS_PROJECT\\Source.cpp",
+              "RelativeToolTip": "OS_PROJECT\\Source.cpp",
+              "ViewState": "AgIAAGYBAAAAAAAAAAAnwEADAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-27T21:18:41.962Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

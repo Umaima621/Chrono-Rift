@@ -1,0 +1,12 @@
+﻿  Source.cpp
+C:\Users\HP\Desktop\Sem4 Lab\OS\Project_OS\OS_PROJECT\OS_PROJECT\Source.cpp(250,34): warning C4566: character represented by universal-character-name '\u25BA' cannot be represented in the current code page (1252)
+C:\Users\HP\Desktop\Sem4 Lab\OS\Project_OS\OS_PROJECT\OS_PROJECT\Source.cpp(341,33): warning C4566: character represented by universal-character-name '\u2605' cannot be represented in the current code page (1252)
+C:\Users\HP\Desktop\Sem4 Lab\OS\Project_OS\OS_PROJECT\OS_PROJECT\Source.cpp(403,40): warning C4566: character represented by universal-character-name '\u25B6' cannot be represented in the current code page (1252)
+C:\Users\HP\Desktop\Sem4 Lab\OS\Project_OS\OS_PROJECT\OS_PROJECT\Source.cpp(423,23): warning C4566: character represented by universal-character-name '\u25B6' cannot be represented in the current code page (1252)
+C:\Users\HP\Desktop\Sem4 Lab\OS\Project_OS\OS_PROJECT\OS_PROJECT\Source.cpp(451,23): warning C4566: character represented by universal-character-name '\u25B6' cannot be represented in the current code page (1252)
+C:\Users\HP\Desktop\Sem4 Lab\OS\Project_OS\OS_PROJECT\OS_PROJECT\Source.cpp(613,108): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\HP\Desktop\Sem4 Lab\OS\Project_OS\OS_PROJECT\OS_PROJECT\Source.cpp(873,37): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\HP\Desktop\Sem4 Lab\OS\Project_OS\OS_PROJECT\OS_PROJECT\Source.cpp(875,34): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\HP\Desktop\Sem4 Lab\OS\Project_OS\OS_PROJECT\OS_PROJECT\Source.cpp(912,28): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\HP\Desktop\Sem4 Lab\OS\Project_OS\OS_PROJECT\OS_PROJECT\Source.cpp(915,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  OS_PROJECT.vcxproj -> C:\Users\HP\Desktop\Sem4 Lab\OS\Project_OS\OS_PROJECT\x64\Debug\OS_PROJECT.exe
